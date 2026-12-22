@@ -208,7 +208,6 @@ Aspiring Data Analyst | Python | SQL | Excel | Power BI
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adibasiddiqui411@gmail.com)
 
 📧 **adibasiddiqui411@gmail.com**  
-📱 **+91-7045366583**
 
 </div>
 
